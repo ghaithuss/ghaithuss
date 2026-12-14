@@ -16,6 +16,7 @@ Computer Science student in Tunisia building **full-stack web apps**, **Android 
 | [**JaRvis – Local AI Agent**](https://github.com/ghaithuss/first_local_ai_agent) | A personal AI assistant running locally on Ollama (Qwen3 8B). It can search the web, check the weather, and open websites after asking you to confirm. Comes with a Flask chat web UI. | Python · Flask · Ollama · Tavily |
 | [**X-O RL AI**](https://github.com/ghaithuss/X-O-reinforcement-learning) | An AI that teaches itself X-O by playing 500,000 games against itself (Monte Carlo learning, ε-greedy). It draws every game against a perfect minimax player. | Python |
 | [**Blackjack RL AI**](https://github.com/ghaithuss/Black_Jack_RL) | An agent that learns when to hit or stand using a Q-table trained over 50,000 simulated hands, and handles the flexible ace correctly. | Python |
+| [**TechShop Sales Analysis**](https://github.com/ghaithuss/techshop-sales-analysis) | Cleans and analyzes 3 months of orders from a small online electronics shop to find where revenue comes from, what sells best and who the top customers are, then turns the findings into advice for the owner. | Python · Pandas |
 | [**Sfido Tutti – Workout App**](https://github.com/kyoma34/Sfido-Tutti---Workout-App) | Team project: workout and fitness app | Java · Android |
 | [**Lost & Found**](https://github.com/Sighassenk/LostAndFound) | Team project: platform to report and find lost items | JavaScript |
 
