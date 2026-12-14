@@ -48,3 +48,15 @@ Computer Science student in Tunisia building **AI agents** and **reinforcement l
 **Tools**
 ![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+
+
+---
+
+## 📌 Now
+
+- 🎓 3rd-year B.Sc. Computer Science at **ISAMM** (Tunis), expected 2027
+- 🎯 Looking for a **PFE internship** in full-stack, mobile or AI development
+- 💼 Previously: IT Intern at **Monoprix headquarters** (Jul–Aug 2025)
+- 📜 Pandas certificate, Kaggle Learn (Nov 2026)
+- 🤝 Member of the ISAMM Microsoft Club
+- 🗣️ Arabic (native) · French (B2) · English (B2) · Spanish (beginner)
