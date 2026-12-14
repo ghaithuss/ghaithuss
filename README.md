@@ -18,7 +18,7 @@ Computer Science student in Tunisia building **full-stack web apps**, **Android 
 | [**Blackjack RL AI**](https://github.com/ghaithuss/Black_Jack_RL) | An agent that learns when to hit or stand using a Q-table trained over 50,000 simulated hands, and handles the flexible ace correctly. | Python |
 | [**TechShop Sales Analysis**](https://github.com/ghaithuss/techshop-sales-analysis) | Cleans and analyzes 3 months of orders from a small online electronics shop to find where revenue comes from, what sells best and who the top customers are, then turns the findings into advice for the owner. | Python · Pandas |
 | [**Sfido Tutti – Workout App**](https://github.com/kyoma34/Sfido-Tutti---Workout-App) | Team project: workout and fitness app | Java · Android |
-| [**Lost & Found**](https://github.com/Sighassenk/LostAndFound) | Team project: platform to report and find lost items | JavaScript |
+| [**Lost & Found**](https://github.com/Sighassenk/LostAndFound) | Team project: full-stack platform to report and find lost items. I built the frontend. | React · JavaScript · Node.js · Express · MongoDB |
 
 ---
 
