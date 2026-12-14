@@ -1,9 +1,9 @@
 # Hi, I'm Ghaith Hbibi 👋
 
-Computer Science student in Tunisia building **full-stack web apps**, **Android apps**, and lately **local AI agents**.
+Computer Science student in Tunisia building **AI agents** and **reinforcement learning** projects from scratch, with hands-on experience in **web** and **Android** apps.
 
 - 🔭 Currently building **JaRvis**, a local AI assistant that runs on my own machine
-- 🌱 Learning: AI agents and tool-calling, Spring Boot, React
+- 🌱 Learning: AI agents and tool-calling, reinforcement learning, Spring Boot, React
 - 🤝 Open to internships and collaboration on web, mobile, or AI projects
 - 📫 Reach me: [LinkedIn](https://linkedin.com/in/ghaith-hbibi-672b62340) · [Email](mailto:ghaithhbibi292@gmail.com)
 
@@ -11,14 +11,14 @@ Computer Science student in Tunisia building **full-stack web apps**, **Android 
 
 ## 🚀 Featured Projects
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**JaRvis – Local AI Agent**](https://github.com/ghaithuss/first_local_ai_agent) | A personal AI assistant running locally on Ollama (Qwen3 8B). It can search the web, check the weather, and open websites after asking you to confirm. Comes with a Flask chat web UI. | Python · Flask · Ollama · Tavily |
-| [**X-O RL AI**](https://github.com/ghaithuss/X-O-reinforcement-learning) | An AI that teaches itself X-O by playing 500,000 games against itself (Monte Carlo learning, ε-greedy). It draws every game against a perfect minimax player. | Python |
-| [**Blackjack RL AI**](https://github.com/ghaithuss/Black_Jack_RL) | An agent that learns when to hit or stand using a Q-table trained over 50,000 simulated hands, and handles the flexible ace correctly. | Python |
-| [**TechShop Sales Analysis**](https://github.com/ghaithuss/techshop-sales-analysis) | Cleans and analyzes 3 months of orders from a small online electronics shop to find where revenue comes from, what sells best and who the top customers are, then turns the findings into advice for the owner. | Python · Pandas |
-| [**Sfido Tutti – Workout App**](https://github.com/kyoma34/Sfido-Tutti---Workout-App) | Team project: workout and fitness app | Java · Android |
-| [**Lost & Found**](https://github.com/Sighassenk/LostAndFound) | Team project: full-stack platform to report and find lost items. I built the frontend. | React · JavaScript · Node.js · Express · MongoDB |
+| Project | What it is | Highlights | Stack |
+|---|---|---|---|
+| [**JaRvis – Local AI Agent**](https://github.com/ghaithuss/first_local_ai_agent) | A personal AI assistant running locally on Ollama (Qwen3 8B), with a Flask chat web UI. | Calls tools to search the web, check the weather and open websites, and asks you to confirm before acting. Runs fully on my own machine. | Python · Flask · Ollama · Tavily |
+| [**X-O RL AI**](https://github.com/ghaithuss/X-O-reinforcement-learning) | An AI that teaches itself X-O through 500,000 games of self-play (Monte Carlo learning, ε-greedy). | **0 losses** in 2,000 games against a perfect minimax player. Learned values for ~16,000 board/move pairs. | Python |
+| [**Blackjack RL AI**](https://github.com/ghaithuss/Black_Jack_RL) | An agent that learns when to hit or stand with a Q-table, by trial and error. | Trained over **50,000** simulated hands, with correct handling of the flexible ace. | Python |
+| [**TechShop Sales Analysis**](https://github.com/ghaithuss/techshop-sales-analysis) | Cleans and analyzes 3 months of orders from a small online electronics shop, then turns the findings into advice for the owner. | Found revenue fell **~55%** in 3 months and flagged a single 1,800 TND order that made one city look like the top market. | Python · Pandas |
+| [**Sfido Tutti – Workout App**](https://github.com/kyoma34/Sfido-Tutti---Workout-App) | Team project: workout and fitness app. | Android app built as a team. | Java · Android |
+| [**Lost & Found**](https://github.com/Sighassenk/LostAndFound) | Team project: full-stack platform to report and find lost items. | I built the frontend with React, React Router and Axios. | React · JavaScript · Node.js · Express · MongoDB |
 
 ---
 
